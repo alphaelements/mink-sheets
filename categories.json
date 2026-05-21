@@ -1,0 +1,39 @@
+[
+  { "id": "filter", "ja": "フィルタ", "en": "Filter", "icon": "filter" },
+  { "id": "amplifier", "ja": "増幅回路", "en": "Amplifier", "icon": "zap" },
+  {
+    "id": "power-supply",
+    "ja": "電源",
+    "en": "Power Supply",
+    "icon": "battery"
+  },
+  {
+    "id": "passive",
+    "ja": "受動素子",
+    "en": "Passive Components",
+    "icon": "circle"
+  },
+  { "id": "digital", "ja": "デジタル", "en": "Digital", "icon": "cpu" },
+  {
+    "id": "signal-processing",
+    "ja": "信号処理",
+    "en": "Signal Processing",
+    "icon": "activity"
+  },
+  { "id": "antenna", "ja": "アンテナ", "en": "Antenna", "icon": "radio" },
+  {
+    "id": "thermal",
+    "ja": "熱設計",
+    "en": "Thermal Design",
+    "icon": "thermometer"
+  },
+  { "id": "physics", "ja": "物理", "en": "Physics", "icon": "atom" },
+  { "id": "math", "ja": "数学", "en": "Mathematics", "icon": "sigma" },
+  {
+    "id": "control",
+    "ja": "制御工学",
+    "en": "Control Engineering",
+    "icon": "sliders"
+  },
+  { "id": "other", "ja": "その他", "en": "Other", "icon": "more-horizontal" }
+]

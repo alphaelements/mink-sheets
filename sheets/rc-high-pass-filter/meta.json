@@ -1,0 +1,29 @@
+{
+  "slug": "rc-high-pass-filter",
+  "version": 1,
+  "title": {
+    "ja": "RC ハイパスフィルタ",
+    "en": "RC High-Pass Filter"
+  },
+  "summary": {
+    "ja": "コンデンサを直列、抵抗を対地に置いた1次 RC ハイパスフィルタ。AC 結合や DC 除去に。fc = 1/(2πRC)。",
+    "en": "A first-order RC high-pass filter with a series capacitor and resistor to ground. For AC coupling and DC removal. fc = 1/(2πRC)."
+  },
+  "category": "filter",
+  "tags": ["rc", "hpf", "passive", "bode"],
+  "author": {
+    "provider": "github",
+    "id": "alphaelements",
+    "handle": "alphaelements",
+    "url": "https://github.com/alphaelements"
+  },
+  "i18n": {
+    "source_locale": "en",
+    "ai_translated": [],
+    "human_reviewed": ["ja", "en"]
+  },
+  "license": "CC-BY-4.0",
+  "created_at": "2026-05-21",
+  "updated_at": "2026-05-21",
+  "renderer_min_version": "0.6.0"
+}

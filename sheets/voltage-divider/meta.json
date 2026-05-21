@@ -1,0 +1,29 @@
+{
+  "slug": "voltage-divider",
+  "version": 1,
+  "title": {
+    "ja": "抵抗分圧回路",
+    "en": "Resistor Voltage Divider"
+  },
+  "summary": {
+    "ja": "抵抗2本で電源電圧を分圧する基本回路。Vout = Vin × R2/(R1+R2)。電源レールを MCU の ADC 入力範囲へ落とす定番。",
+    "en": "Two resistors split a supply voltage. Vout = Vin × R2/(R1+R2). A go-to block for scaling a rail down to an MCU ADC input range."
+  },
+  "category": "passive",
+  "tags": ["voltage-divider", "resistor", "passive", "ohms-law"],
+  "author": {
+    "provider": "github",
+    "id": "alphaelements",
+    "handle": "alphaelements",
+    "url": "https://github.com/alphaelements"
+  },
+  "i18n": {
+    "source_locale": "en",
+    "ai_translated": [],
+    "human_reviewed": ["ja", "en"]
+  },
+  "license": "CC-BY-4.0",
+  "created_at": "2026-05-21",
+  "updated_at": "2026-05-21",
+  "renderer_min_version": "0.6.0"
+}

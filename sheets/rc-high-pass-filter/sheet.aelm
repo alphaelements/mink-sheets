@@ -1,0 +1,48 @@
+# aelm-version: 0.4.1
+
+// title: RC High-Pass Filter
+// topic: stdlib-parts
+// tags: #AELM #EDA #Filter #AnalogCircuits #Electronics #Math #Notes
+// hint: First-order RC high-pass filter — the capacitor sits in series and the resistor to ground, the mirror image of the low-pass. Cutoff frequency fc = 1/(2πRC). Used for AC coupling and removing DC offsets. The transfer function and cutoff formula are annotated using `notes {}` with embedded `$...$` math.
+
+use "passive.alib"
+use "sources.alib"
+use "measurement.alib"
+
+module RCHighPass {
+    nets {
+        GND: ground { symbol: gnd_flag }
+    }
+    instances {
+        C1:    Capacitor(value: 1.6n)                 place: (4, 6)
+        Sig:   VAC(amplitude: 100m, frequency: 1k)    place: C1.p1(-3, 2)
+        R1:    Resistor(value: 10k)                   place: C1.p2(1, 2) rot: 90
+        Probe: ScopeProbe                             place: C1.p2(4, 0)
+
+        G1:    net GND                                place: Sig.p2(0, 1)
+        G2:    net GND                                place: R1.p2(0, 1)
+        G3:    net GND                                place: Probe.gnd(0, 3)
+    }
+    connections {
+        Sig.p1    -> C1.p1 via: (0, 6)
+        C1.p2     -> R1.p1
+        C1.p2     -> Probe.tip
+        Sig.p2    -> G1.pin
+        R1.p2     -> G2.pin
+        Probe.gnd -> G3.pin
+    }
+
+    notes {
+        N_TITLE: note "RC High-Pass Filter"
+            place: C1.p1(2, -3)
+            style { font_size: 2.0; font_weight: bold; background: "none"; }
+
+        N_TRANSFER: note "$H(s) = \frac{sRC}{1 + sRC}$"
+            place: C1.p2(-4, 8)
+            style { font_size: 1.8; background: "none"; }
+
+        N_CUTOFF: note "$f_c = \frac{1}{2\pi RC} \approx 10\,kHz$"
+            place: C1.p2(3, 8)
+            style { font_size: 1.8; background: "none"; }
+    }
+}

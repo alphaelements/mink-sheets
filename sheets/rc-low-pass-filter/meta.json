@@ -1,0 +1,29 @@
+{
+  "slug": "rc-low-pass-filter",
+  "version": 1,
+  "title": {
+    "ja": "RC ローパスフィルタ",
+    "en": "RC Low-Pass Filter"
+  },
+  "summary": {
+    "ja": "抵抗1本とコンデンサ1本で作る1次 RC ローパスフィルタ。カットオフ周波数 fc = 1/(2πRC) を計算します。",
+    "en": "A first-order RC low-pass filter from one resistor and one capacitor. Computes the cutoff frequency fc = 1/(2πRC)."
+  },
+  "category": "filter",
+  "tags": ["rc", "lpf", "passive", "bode"],
+  "author": {
+    "provider": "github",
+    "id": "alphaelements",
+    "handle": "alphaelements",
+    "url": "https://github.com/alphaelements"
+  },
+  "i18n": {
+    "source_locale": "en",
+    "ai_translated": [],
+    "human_reviewed": ["ja", "en"]
+  },
+  "license": "CC-BY-4.0",
+  "created_at": "2026-05-21",
+  "updated_at": "2026-05-21",
+  "renderer_min_version": "0.6.0"
+}

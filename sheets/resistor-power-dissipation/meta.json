@@ -1,0 +1,27 @@
+{
+  "slug": "resistor-power-dissipation",
+  "version": 1,
+  "title": {
+    "en": "Resistor Power Dissipation"
+  },
+  "summary": {
+    "en": "Computes the power a resistor dissipates from current and resistance. P = I^2 * R. Useful for picking a resistor wattage rating with headroom."
+  },
+  "category": "passive",
+  "tags": ["resistor", "power", "passive", "ohms-law"],
+  "author": {
+    "provider": "github",
+    "id": "alphaelements",
+    "handle": "alphaelements",
+    "url": "https://github.com/alphaelements"
+  },
+  "i18n": {
+    "source_locale": "en",
+    "ai_translated": [],
+    "human_reviewed": ["en"]
+  },
+  "license": "CC-BY-4.0",
+  "created_at": "2026-05-21",
+  "updated_at": "2026-05-21",
+  "renderer_min_version": "0.6.0"
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "led-current-limiter",
+  "version": 1,
+  "title": {
+    "ja": "LED 電流制限抵抗",
+    "en": "LED with Current-Limiting Resistor"
+  },
+  "summary": {
+    "ja": "最もシンプルな LED 駆動回路。直列抵抗で順電流を決める: R = (Vcc − Vf) / If。例: 5V, Vf=2V, If=10mA → R≈300Ω。",
+    "en": "The simplest LED-driving circuit. A series resistor sets the forward current: R = (Vcc − Vf) / If. e.g. 5V, Vf=2V, If=10mA → R≈300Ω."
+  },
+  "category": "passive",
+  "tags": ["led", "resistor", "ohms-law"],
+  "author": {
+    "provider": "github",
+    "id": "alphaelements",
+    "handle": "alphaelements",
+    "url": "https://github.com/alphaelements"
+  },
+  "i18n": {
+    "source_locale": "en",
+    "ai_translated": [],
+    "human_reviewed": ["ja", "en"]
+  },
+  "license": "CC-BY-4.0",
+  "created_at": "2026-05-21",
+  "updated_at": "2026-05-21",
+  "renderer_min_version": "0.6.0"
+}
